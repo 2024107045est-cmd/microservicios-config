@@ -16,7 +16,7 @@ spring:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/ms_producto?useSSL=false&allowPublicKeyRetrieval=true
     username: ${DB_PRODUCTO_USER:ms_app}
-    password: ${DB_PRODUCTO_PASSWORD:'Coloca_Aqui_Una_Contraseña_Nueva'}
+    password: ${DB_PRODUCTO_PASSWORD:123456}
   cloud:
     openfeign:
       circuitbreaker:
